@@ -1,0 +1,1 @@
+This project is a Python-based calculator built using Python IDLE. It allows users to perform basic arithmetic operations such as addition, subtraction, multiplication, and division directly from the console. The program demonstrates fundamental Python concepts like variables, functions, user input, and conditional statements.
